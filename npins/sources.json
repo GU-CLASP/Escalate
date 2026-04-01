@@ -1,0 +1,27 @@
+{
+  "pins": {
+    "nixpkgs": {
+      "type": "Channel",
+      "name": "nixpkgs-unstable",
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.05pre963717.a07d4ce6bee6/nixexprs.tar.xz",
+      "hash": "0m542w1kys1ls253vvmjzqbn1lq75pdcqpi7wipl8wl3jd6igz45"
+    },
+    "rater": {
+      "type": "GitRelease",
+      "repository": {
+        "type": "GitHub",
+        "owner": "jeffreypullin",
+        "repo": "rater"
+      },
+      "pre_releases": false,
+      "version_upper_bound": null,
+      "release_prefix": null,
+      "submodules": false,
+      "version": "v1.3.2",
+      "revision": "4161d8eef536c2ee66b8faf8499aafa0dce2ba5c",
+      "url": "https://api.github.com/repos/jeffreypullin/rater/tarball/v1.3.2",
+      "hash": "0dxbhqp4r5qarfc2ilwy9i5l7and8jv34d26i8yizqi17y93qvmb"
+    }
+  },
+  "version": 5
+}
